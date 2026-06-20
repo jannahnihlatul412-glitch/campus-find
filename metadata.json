@@ -1,0 +1,6 @@
+{
+  "name": "TemuHilang Lost & Found",
+  "description": "Sistem informasi cerdas untuk melaporkan, mencari, dan mencocokkan barang hilang dan ditemukan dengan tingkat akurasi tinggi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
